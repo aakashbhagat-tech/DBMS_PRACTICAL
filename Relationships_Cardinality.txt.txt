@@ -1,0 +1,32 @@
+DBMS PRACTICAL - UNIT 1
+
+3. RELATIONSHIPS AND CARDINALITY
+
+1. DEPARTMENT - STUDENT
+   Relationship: Has
+   Cardinality: One-to-Many (1:N)
+
+2. DEPARTMENT - FACULTY
+   Relationship: Employs
+   Cardinality: One-to-Many (1:N)
+
+3. DEPARTMENT - COURSE
+   Relationship: Offers
+   Cardinality: One-to-Many (1:N)
+
+4. STUDENT - ENROLLMENT
+   Relationship: Has
+   Cardinality: One-to-Many (1:N)
+
+5. COURSE - ENROLLMENT
+   Relationship: Has
+   Cardinality: One-to-Many (1:N)
+
+CONCLUSION:
+
+A student can enroll in multiple courses.
+A course can have multiple students.
+
+Therefore, STUDENT and COURSE have
+a Many-to-Many (M:N) relationship,
+which is resolved using the ENROLLMENT entity.

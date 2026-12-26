@@ -1,0 +1,48 @@
+DBMS PRACTICAL - UNIT 1
+
+TITLE:
+Design and Implementation of a College
+Database Using ER Model
+
+1. STUDENT
+Attributes:
+- Student_ID
+- Student_Name
+- Email
+- Phone
+- DOB
+- Gender
+- Department_ID
+
+2. FACULTY
+Attributes:
+- Faculty_ID
+- Faculty_Name
+- Email
+- Phone
+- Designation
+- Department_ID
+
+3. DEPARTMENT
+Attributes:
+- Department_ID
+- Department_Name
+- HOD_Name
+- Location
+
+4. COURSE
+Attributes:
+- Course_ID
+- Course_Name
+- Credits
+- Duration
+- Department_ID
+
+5. ENROLLMENT
+Attributes:
+- Enrollment_ID
+- Student_ID
+- Course_ID
+- Enrollment_Date
+- Semester
+- Academic_Year

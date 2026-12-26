@@ -1,0 +1,88 @@
+
+DBMS PRACTICAL - UNIT 1
+
+TITLE: COLLEGE MANAGEMENT SYSTEM
+
+5. CONVERSION OF ER DIAGRAM INTO RELATIONAL SCHEMA
+
+1. DEPARTMENT TABLE
+
+DEPARTMENT(
+    Department_ID PRIMARY KEY,
+    Department_Name,
+    HOD_Name,
+    Location
+)
+
+2. STUDENT TABLE
+
+STUDENT(
+    Student_ID PRIMARY KEY,
+    Student_Name,
+    Email,
+    Phone,
+    DOB,
+    Gender,
+    Department_ID FOREIGN KEY
+)
+
+Foreign Key:
+Department_ID REFERENCES DEPARTMENT(Department_ID)
+
+
+3. FACULTY TABLE
+
+FACULTY(
+    Faculty_ID PRIMARY KEY,
+    Faculty_Name,
+    Email,
+    Phone,
+    Designation,
+    Department_ID FOREIGN KEY
+)
+
+Foreign Key:
+Department_ID REFERENCES DEPARTMENT(Department_ID)
+
+
+4. COURSE TABLE
+
+COURSE(
+    Course_ID PRIMARY KEY,
+    Course_Name,
+    Credits,
+    Duration,
+    Department_ID FOREIGN KEY
+)
+
+Foreign Key:
+Department_ID REFERENCES DEPARTMENT(Department_ID)
+
+
+5. ENROLLMENT TABLE
+
+ENROLLMENT(
+    Enrollment_ID PRIMARY KEY,
+    Student_ID FOREIGN KEY,
+    Course_ID FOREIGN KEY,
+    Enrollment_Date,
+    Semester,
+    Academic_Year
+)
+
+Foreign Keys:
+Student_ID REFERENCES STUDENT(Student_ID)
+Course_ID REFERENCES COURSE(Course_ID)
+
+
+CONCLUSION:
+
+The ER diagram has been converted into
+five relational tables.
+
+Primary keys uniquely identify each record.
+Foreign keys establish relationships between
+the tables and maintain referential integrity.
+The ENROLLMENT table resolves the
+many-to-many relationship between STUDENT
+and COURSE.

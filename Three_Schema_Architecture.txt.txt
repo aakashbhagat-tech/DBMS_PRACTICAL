@@ -1,0 +1,57 @@
+
+DBMS PRACTICAL - UNIT 1
+
+7. THREE-SCHEMA ARCHITECTURE
+
+Three-Schema Architecture is a database
+architecture that divides a database system
+into three different levels.
+
+1. EXTERNAL LEVEL (VIEW LEVEL)
+
+The external level describes how different
+users view the database.
+
+Example:
+- Students can view their enrollment details.
+- Faculty can view student and course details.
+- Administrators can access complete records.
+
+2. CONCEPTUAL LEVEL (LOGICAL LEVEL)
+
+The conceptual level describes the complete
+logical structure of the database.
+
+It defines entities, attributes, relationships
+and constraints.
+
+Example:
+Our CollegeDB contains five tables:
+- STUDENT
+- FACULTY
+- DEPARTMENT
+- COURSE
+- ENROLLMENT
+
+It also defines primary keys and foreign keys.
+
+3. INTERNAL LEVEL (PHYSICAL LEVEL)
+
+The internal level describes how the database
+is physically stored in the computer system.
+
+It includes storage structures, indexes,
+data files and access methods.
+
+Example:
+MySQL manages the physical storage of the
+CollegeDB tables on the computer.
+
+CONCLUSION:
+
+The three-schema architecture separates
+user views, logical database design and
+physical data storage.
+
+It provides data abstraction and supports
+data independence.

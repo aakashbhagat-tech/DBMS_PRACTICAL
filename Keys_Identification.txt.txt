@@ -1,0 +1,51 @@
+DBMS PRACTICAL - UNIT 1
+
+2. PRIMARY KEY AND FOREIGN KEY IDENTIFICATION
+
+A. PRIMARY KEYS
+
+1. STUDENT
+   Primary Key: Student_ID
+
+2. FACULTY
+   Primary Key: Faculty_ID
+
+3. DEPARTMENT
+   Primary Key: Department_ID
+
+4. COURSE
+   Primary Key: Course_ID
+
+5. ENROLLMENT
+   Primary Key: Enrollment_ID
+
+
+B. FOREIGN KEYS
+
+1. STUDENT
+   Foreign Key: Department_ID
+   References: DEPARTMENT(Department_ID)
+
+2. FACULTY
+   Foreign Key: Department_ID
+   References: DEPARTMENT(Department_ID)
+
+3. COURSE
+   Foreign Key: Department_ID
+   References: DEPARTMENT(Department_ID)
+
+4. ENROLLMENT
+   Foreign Key: Student_ID
+   References: STUDENT(Student_ID)
+
+   Foreign Key: Course_ID
+   References: COURSE(Course_ID)
+
+
+C. CONCLUSION
+
+Primary Keys uniquely identify each record
+in a table.
+
+Foreign Keys establish relationships between
+different tables and maintain referential integrity.
